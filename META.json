@@ -1,0 +1,61 @@
+{
+  "category": "package-repositories",
+  "created_date": "2025-09-15T22:48:59.421243",
+  "default_ports": [
+    80,
+    443,
+    4873
+  ],
+  "dependencies": [],
+  "description": "verdaccio is a free and open-source npm registry proxy. Verdaccio provides lightweight private npm proxy registry",
+  "difficulty_level": "intermediate",
+  "documentation_url": "https://howtomgr.github.io/package-repositories/verdaccio",
+  "estimated_setup_time": "15-30 minutes",
+  "features": [
+    "multi-os-support",
+    "comprehensive-documentation",
+    "security-hardening",
+    "performance-optimization",
+    "backup-restore-procedures",
+    "troubleshooting-guides"
+  ],
+  "guide_path": "/package-repositories/verdaccio",
+  "installation_methods": [
+    "native-packages",
+    "source-compilation"
+  ],
+  "last_updated": "2025-09-15T22:48:59.421269",
+  "license": "Open Source",
+  "maintenance_status": "active",
+  "name": "verdaccio",
+  "repository_url": "https://github.com/howtomgr/verdaccio",
+  "spec_version": "2.0",
+  "subcategory": "package-repositories",
+  "supported_os": [
+    "rhel",
+    "centos",
+    "rocky",
+    "almalinux",
+    "debian",
+    "ubuntu",
+    "arch",
+    "alpine",
+    "opensuse",
+    "sles",
+    "macos",
+    "freebsd",
+    "windows"
+  ],
+  "tags": [
+    "package-repositories",
+    "containerization",
+    "observability",
+    "data-storage",
+    "networking",
+    "security",
+    "data-protection"
+  ],
+  "title": "verdaccio Installation Guide",
+  "version": "1.0.0",
+  "website_url": "https://howtomgr.github.io/package-repositories/verdaccio"
+}
